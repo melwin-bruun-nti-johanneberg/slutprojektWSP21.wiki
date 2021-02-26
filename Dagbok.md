@@ -11,4 +11,11 @@ Det jag gjorde under denna lektion var att skriva scss så att jag fick en bra h
 
 Det jag hade problem med denna lektion var problemet med databasen, men frågade om hjälp och vi lyckades lösa det. Genom att sätta ditt role på users table och använda siffor för id på det. sedan hade jag lite problem med scss för att komma på hur jag ville det skulle se ut. 
 
-Det som gick bra under denna lektion var motivation att arbeta, samt att sammanarbetat med andra gjorde det lättare. En annan sak var att kodandet gick väldigt bra idag där det gick som på snöre och att jag fick model.rb att integrera med app.rb så att ag följer MVC. 
+Det som gick bra under denna lektion var motivation att arbeta, samt att sammanarbetat med andra gjorde det lättare. En annan sak var att kodandet gick väldigt bra idag där det gick som på snöre och att jag fick model.rb att integrera med app.rb så att jag följer MVC. 
+
+# 2021-02-26 fredag lektion
+Det jag har gjort under denna arbetspass var att fixa små saker runt i koden. Sedan efter detta så arbetade jag med DB databasen och model.rb så att dem fungerar med varandra, för att jag länger alla mina kopplingar till databasen som funktioner i model.rb. Medans jag gjorde detta fick jag skriva SQL code och kolla på gamla projekt så jag skriver inte fel. Samt kolla så den integrerar med databasen på rätt sätt. Efter detta så började fixa min första sida på hemsidan så jag kan börja med andra senare. Sedan letade jag rätt på en bild till hemsidan första sida. DÅ jag tog den ifrån https://wallpaperaccess.com/retro-gamer som är en sida där det finns grattis och icke-copywriter wallpaper för användning. 
+
+Fick ett problem med databasen "role" då hur man skulle sätta rollerna på användaren, då med hjälp av läraren att jag kommer hårdkoda in i databasen för att lösa detta och med hjälp av session också. 
+
+Det jag kommer göra här näst är att piffa till registera och loga in slimen så dem ser snygga ut och sedan börja med sidorna vad som händer när man inte loggar in visas. 
