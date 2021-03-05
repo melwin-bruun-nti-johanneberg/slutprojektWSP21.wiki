@@ -19,3 +19,9 @@ Det jag har gjort under denna arbetspass var att fixa små saker runt i koden. S
 Fick ett problem med databasen "role" då hur man skulle sätta rollerna på användaren, då med hjälp av läraren att jag kommer hårdkoda in i databasen för att lösa detta och med hjälp av session också. 
 
 Det jag kommer göra här näst är att piffa till registera och loga in slimen så dem ser snygga ut och sedan börja med sidorna vad som händer när man inte loggar in visas. 
+
+
+# 2021-03-05 fredag lektion
+Det jag har gjort under denna arbetspass var att snygga till registera sidan och logga in sidan så den ser finare ut. Samt såg till att alla model.rb funktioner fungera som dem skulle genom att prova logga in. Sedan efter det så skrev jag mer i app.rb för att se till alla router gick där dem skulle. Sen efter detta så började jag på sidan där man inte loggar in för slim och hur den ser ut samtidigt då för inloggade också fast kommer lägga till lite saker då Samt så hårdkordade jag in gengres och företag i Databasen för sedan kunnas användas i uppgiften och kunna göra en många till många relation till varandra.
+
+Det gick lite långsamt idag gemfört med andra gånger men det gick fortfarande framåt. Men nästa gång kommer jag fortsätta med dessa sidorna sedan även lägga till spelen i Databasen för sedan få upp dem på sidan.
