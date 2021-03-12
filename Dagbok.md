@@ -25,3 +25,9 @@ Det jag kommer göra här näst är att piffa till registera och loga in slimen 
 Det jag har gjort under denna arbetspass var att snygga till registera sidan och logga in sidan så den ser finare ut. Samt såg till att alla model.rb funktioner fungera som dem skulle genom att prova logga in. Sedan efter det så skrev jag mer i app.rb för att se till alla router gick där dem skulle. Sen efter detta så började jag på sidan där man inte loggar in för slim och hur den ser ut samtidigt då för inloggade också fast kommer lägga till lite saker då Samt så hårdkordade jag in gengres och företag i Databasen för sedan kunnas användas i uppgiften och kunna göra en många till många relation till varandra.
 
 Det gick lite långsamt idag gemfört med andra gånger men det gick fortfarande framåt. Men nästa gång kommer jag fortsätta med dessa sidorna sedan även lägga till spelen i Databasen för sedan få upp dem på sidan.
+
+
+#  2021-03-12 fredag lektion
+det jag har gjort denna lektion har varit att kolla på ER-diagram igen efter läraren sa till att förbättra den. Samt sedan gjorde jag grund arbetet till alla sidor och såg till alla resful route är korrekta i sidan. Sedan började jag kolla på inner join och hur jag kunde få ute information ut på sidan. Under detta gjorde jag även mer table i databasen för relationerna för titlerna och genres och företagen för att få många till många relation,
+
+Det som gick mindre bra under lektion var att få fram den rätta sqlite koden coh sedan sessions att fungera så jag kan få fram information på sidan. MEn har fortfarande inte lyckas, Så nästa lektion ska jag sätta mig i i detta för att få det fungera, 
