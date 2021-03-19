@@ -30,4 +30,12 @@ Det gick lite långsamt idag gemfört med andra gånger men det gick fortfarande
 #  2021-03-12 fredag lektion
 det jag har gjort denna lektion har varit att kolla på ER-diagram igen efter läraren sa till att förbättra den. Samt sedan gjorde jag grund arbetet till alla sidor och såg till alla resful route är korrekta i sidan. Sedan började jag kolla på inner join och hur jag kunde få ute information ut på sidan. Under detta gjorde jag även mer table i databasen för relationerna för titlerna och genres och företagen för att få många till många relation,
 
-Det som gick mindre bra under lektion var att få fram den rätta sqlite koden coh sedan sessions att fungera så jag kan få fram information på sidan. MEn har fortfarande inte lyckas, Så nästa lektion ska jag sätta mig i i detta för att få det fungera, 
+Det som gick mindre bra under lektion var att få fram den rätta sqlite koden coh sedan sessions att fungera så jag kan få fram information på sidan. MEn har fortfarande inte lyckas, Så nästa lektion ska jag sätta mig i i detta för att få det fungera. 
+
+
+# 2021-03-19 fredag lektion
+Det jag har gjort under denna lektion var att se till så alla slim grunder till alla sidor är ok och nu behöver jag bara sa in informationen från databasen. Samt så har jag gjort en nav för dem som har ett konto för att kunna nå andra sidor och deras min sida där alla spel man gillar skall komma up. Samt så har jag hårdkodat in spel och deras relation till varandra med företagen och geners. Samt också så gjorde jag om ER-diagramet igen efterfrågan från läraren Då jag kollade upp på presentation på den för att få den så bra som mögligt.  
+
+Då det jag har haft problem nu är att kunna fortsätta med session och id på dem olika sakerna samt nu även att få att inner join att fungera för att kunna få information ut ifrån data basen,
+
+Då jag kommer fortsätta med detta nästa gång för allt annas css ocg grunderna är klara för hela sidan.
