@@ -39,3 +39,7 @@ Det jag har gjort under denna lektion var att se till så alla slim grunder till
 Då det jag har haft problem nu är att kunna fortsätta med session och id på dem olika sakerna samt nu även att få att inner join att fungera för att kunna få information ut ifrån data basen,
 
 Då jag kommer fortsätta med detta nästa gång för allt annas css ocg grunderna är klara för hela sidan.
+
+
+#2021-03-26 fredag lektion
+Det jag har gjort idag har varit mycket teori med SQLite för att kunna använda Inner JION och få fram Information på hemsidan. Då jag lyckades med att få in titlarna in i hemsidan men inget annat än så länge. Då det va mycket teori så var det värdefullt tid då jag har mer förståelse av vad jag gör och hur dem fungerar.  Då jag har haft väldigt mycket problem att få det att fungera så har jag lärt mig av mistaken och hur man debugger lite också. Det jag kommer göra framåt är att fortsätta med SQlite för att fi i information på hemsidan 
