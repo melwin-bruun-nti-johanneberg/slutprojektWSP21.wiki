@@ -43,3 +43,7 @@ Då jag kommer fortsätta med detta nästa gång för allt annas css ocg grunder
 
 # 2021-03-26 fredag lektion
 Det jag har gjort idag har varit mycket teori med SQLite för att kunna använda Inner JION och få fram Information på hemsidan. Då jag lyckades med att få in titlarna in i hemsidan men inget annat än så länge. Då det va mycket teori så var det värdefullt tid då jag har mer förståelse av vad jag gör och hur dem fungerar.  Då jag har haft väldigt mycket problem att få det att fungera så har jag lärt mig av mistaken och hur man debugger lite också. Det jag kommer göra framåt är att fortsätta med SQlite för att fi i information på hemsidan 
+
+
+#2021-04-16 fredag lektion
+Det jag har gjort idag har varit mycket med fil namn och locals så jag kan få upp bilder på spelen samt få ut rätt information på rätt plats. DÄr jag har även sätt till så att jag har grunder inför nästa sida på projektet. Senare har jag hjälp William idag med små fel och routes då han hade mycket problem av någon anledning, hade inga större problem idag under arbetsgången då kändes att det gick på snöre för de mesta- Jag kommer nu fram över börja med model.rb med olika funktioner som jag behöver framåt. Samt logain sidan då jag är klar nu med den valiga.    
