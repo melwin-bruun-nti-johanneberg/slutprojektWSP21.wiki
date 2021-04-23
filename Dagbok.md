@@ -46,8 +46,10 @@ Det jag har gjort idag har varit mycket teori med SQLite för att kunna använda
 
 
 #2021-04-16 fredag lektion
+
 Det jag har gjort idag har varit mycket med fil namn och locals så jag kan få upp bilder på spelen samt få ut rätt information på rätt plats. DÄr jag har även sätt till så att jag har grunder inför nästa sida på projektet. Senare har jag hjälp William idag med små fel och routes då han hade mycket problem av någon anledning, hade inga större problem idag under arbetsgången då kändes att det gick på snöre för de mesta- Jag kommer nu fram över börja med model.rb med olika funktioner som jag behöver framåt. Samt logain sidan då jag är klar nu med den vanliga.  
 
 
-#2021-04-23 fredag lektion 
+#2021-04-23 fredag lektion
+ 
 Det jag har gjort denna lektion var att flytta över all information från den vanliga över till den login sidorna. Då jag använde mer locals och id i routesen för att kunna komma till dem specifika för användaren. Då jag sedan bröjade med dem funktionerna som skulle vara på dem inlogade sidorna, samt ändrade jag lite i databasen för att kunna spara en relation mellan user och title. Där jag sedan håller på att cruda på min MINSDIA sidan så jag ändra innehållet där. Nu har litte problem med att spara en relation men de går framåt. Det som har gått bra under lektion har varit flytet jag fick efter informationen över till inloggade sidan. Samt så gick bra bär jag hjälpte andra under lektion för då fick jag egna ider och tankar hur jag skulle lösa mina problem. 
